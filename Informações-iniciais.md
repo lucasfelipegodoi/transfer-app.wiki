@@ -1,6 +1,3 @@
-# Transfer App
-
-
 ## Características
 Projeto desenvolvido usando [Lumem](https://lumen.laravel.com/) e banco de dados MySQL.
 A intenção do projeto é exemplificar o cenário de transação financeira entre duas contas.
