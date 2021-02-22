@@ -6,7 +6,7 @@ Corpo da requisição:
       "name": "Usuário lojista",
 	"email": "comum@mail.com",
 	"password": "12345",
-    "document" : "43707813886",
+    "document" : "12345678",
     "users_type_id" : 1
 }
 
