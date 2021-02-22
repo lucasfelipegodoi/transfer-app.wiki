@@ -1,4 +1,4 @@
-### oauth/token
+### POST oauth/token
 
 Método responsável pela geração do token a ser utilizado nas requisições que são necessárias autenticação.
 Corpo da requisição:
