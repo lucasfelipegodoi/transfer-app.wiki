@@ -1,4 +1,4 @@
-### /user
+### POST /user
 
 Rota pública destinada ao cadastro de um usuário na aplicação.
 Corpo da requisição:
