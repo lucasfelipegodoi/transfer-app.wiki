@@ -21,5 +21,17 @@ Para que a aplicação fique disponível, é possível ou configurar um servidor
 
 ## Documentação 
 
+Os métodos disponíveis na API são os seguintes:
+
+[Cadastro de usuário](https://github.com/lucasfelipegodoi/transfer-app/wiki/Cadastro-de-usu%C3%A1rio)
+
+[Autenticação](https://github.com/lucasfelipegodoi/transfer-app/wiki/Autentica%C3%A7%C3%A3o)
+
+[Retorna informações do usuário](https://github.com/lucasfelipegodoi/transfer-app/wiki/Retorna-informa%C3%A7%C3%B5es-do-usu%C3%A1rio)
+
+[Depositar valor a uma carteira (conta)](https://github.com/lucasfelipegodoi/transfer-app/wiki/Depositar-valor-a-uma-carteira-(conta))
+
+[Transferência entre contas](https://github.com/lucasfelipegodoi/transfer-app/wiki/Transfer%C3%AAncia-entre-contas)
+
 ## Postman
 [Download](https://github.com/lucasfelipegodoi/transfer-app/tree/master/docs)
