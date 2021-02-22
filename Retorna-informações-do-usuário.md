@@ -1,4 +1,4 @@
-### user/{id_user}
+### GET user/{id_user}
 
 Retorna as informações do usuário.
 Método deve incluir no cabeçalho o token obtido durante a autenticação.
